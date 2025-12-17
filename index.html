@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Triathlon Urbain des Lumières – Lyon 2026</title>
+  <meta name="description" content="Participez au Triathlon Urbain des Lumières à Lyon : course, vélo et nage de nuit dans un parcours lumineux unique. Inscriptions ouvertes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="logo" href="index.html" aria-label="Accueil Triathlon Urbain des Lumières">TUL</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰</button>
+      <ul id="menu" class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="event.html">L’évènement</a></li>
+        <li><a href="#inscriptions">Inscriptions</a></li>
+        <li><a href="#programme">Programme</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero container">
+      <h1>Triathlon Urbain des Lumières</h1>
+      <p class="subtitle">20–21 juin 2026 • Lyon • Parcours nocturne lumineux</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#inscriptions">Je m’inscris</a>
+        <a class="btn btn-outline" href="event.html">Découvrir l’évènement</a>
+      </div>
+      <figure class="hero-media" aria-label="Visuel héro du triathlon nocturne">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1600&auto=format&fit=crop" alt="Athlètes courant dans une ville illuminée la nuit" />
+        <figcaption>Un triathlon unique au cœur de la ville, de nuit.</figcaption>
+      </figure>
+    </section>
+  </header>
+
+  <main>
+    <section id="points-forts" class="container grid-3">
+      <article class="card">
+        <h2>Parcours lumineux</h2>
+        <p>Balisage LED, arches lumineuses et zones photo pour une expérience immersive.</p>
+      </article>
+      <article class="card">
+        <h2>Sécurité & chrono</h2>
+        <p>Encadrement pro, assistance nautique, chronométrage électronique et live tracking.</p>
+      </article>
+      <article class="card">
+        <h2>Ambiance & village</h2>
+        <p>DJ sets, food-court local, stands partenaires, animations pour tous.</p>
+      </article>
+    </section>
+
+    <section id="programme" class="container">
+      <h2>Programme</h2>
+      <div class="timeline">
+        <div class="time-item">
+          <time datetime="2026-06-20T18:00">Samedi 18:00</time>
+          <p>Ouverture du village, retrait des dossards.</p>
+        </div>
+        <div class="time-item">
+          <time datetime="2026-06-20T21:30">Samedi 21:30</time>
+          <p>Briefing sécurité & warm-up.</p>
+        </div>
+        <div class="time-item">
+          <time datetime="2026-06-20T22:00">Samedi 22:00</time>
+          <p>Départ Triathlon (Solo, Duo, Team).</p>
+        </div>
+        <div class="time-item">
+          <time datetime="2026-06-21T00:30">Dimanche 00:30</time>
+          <p>Arrivées & podiums.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscriptions" class="container">
+      <h2>Inscriptions</h2>
+      <div class="pricing">
+        <article class="price-card">
+          <h3>Solo</h3>
+          <p class="price">49 €</p>
+          <ul>
+            <li>Dossard nominatif</li>
+            <li>Chrono & tracking</li>
+            <li>Ravito + médaille finisher</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Pré-inscription</a>
+        </article>
+        <article class="price-card">
+          <h3>Duo Relais</h3>
+          <p class="price">79 €</p>
+          <ul>
+            <li>2 dossards</li>
+            <li>Relais libre (course/vélo/nage)</li>
+            <li>Pack photo + médaille</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Pré-inscription</a>
+        </article>
+        <article class="price-card">
+          <h3>Team of 4</h3>
+          <p class="price">129 €</p>
+          <ul>
+            <li>4 dossards</li>
+            <li>Format fun & corporate</li>
+            <li>Accès zone VIP</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Pré-inscription</a>
+        </article>
+      </div>
+      <p class="note">Tarifs *early bird* valables jusqu’au 31 mars 2026.</p>
+    </section>
+
+    <section aria-labelledby="map-title" class="container">
+      <h2 id="map-title">Lieux clés</h2>
+      <div class="map-embed">
+        <!-- Placeholder carte – remplace par une iframe Google Maps si besoin -->
+        <img src="https://images.unsplash.com/photo-1504980432194-30f84be122ef?q=80&w=1600&auto=format&fit=crop" alt="Vue aérienne nocturne d'une ville avec fleuve" />
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2>Contact & Pré-inscriptions</h2>
+      <form class="form" action="#" method="post">
+        <div class="form-row">
+          <label for="name">Nom complet</label>
+          <input id="name" name="name" type="text" required placeholder="Ex : Alex Durand" />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="Ex : alex@example.com" />
+        </div>
+        <div class="form-row">
+          <label for="category">Catégorie</label>
+          <select id="category" name="category" required>
+            <option value="">Choisir…</option>
+            <option value="solo">Solo</option>
+            <option value="duo">Duo Relais</option>
+            <option value="team4">Team of 4</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Questions, préférences, etc."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 Triathlon Urbain des Lumières • Lyon</p>
+      <ul class="footer-links">
+        <li><a href="event.html">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" aria-disabled="true">Mentions légales</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // Petit JS pour le menu mobile (sans framework)
+    const btn = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('menu');
+    btn?.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      menu.classList.toggle('open');
+    });
+   </script>
+</body>
